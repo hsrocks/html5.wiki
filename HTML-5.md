@@ -45,7 +45,15 @@ HTML5 uses **UTF-8** and you define it with just one meta tag:
 
 # Few HTML5 elements
 
-## `<Header>` : Similar to `<div>` tag ; it also does not do anything but its a container for heading section of page or heading section of article . It can contain website branding, navigation elements etc.
+## `<Header>` : 
+
+Similar to `<div>` tag ; it also does not do anything but its a container for heading section of page or heading section of article . It can contain website branding, navigation elements etc.
+
+## `<Footer>` : 
+
+Similar to `<div>` tag ; it also does not do anything but its a container for footer section of page or footer section of article . It will mainly contain the copyright info or author info.
+
+ 
 
 
 
