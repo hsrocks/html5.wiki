@@ -10,5 +10,6 @@ So basically before going into HTML5 let us understand that :
 
 # Features of HTML 5
 
-* Semantic Elements - Sementic elements are those which gives the document some meaning as compared to those which just look a certain way but dont giving developer meaning . Eg. `<header>`,`<footer>`,`<article>`,`<section>`,`<main>`,`<aside>` 
+* **Semantic Elements** - Sementic elements are those which gives the document some meaning as compared to those which just look a certain way but dont giving developer meaning .A semantic element clearly describes its meaning to both the browser and the developer. Eg. `<header>`,`<footer>`,`<article>`,`<section>`,`<main>`,`<aside>` 
+
 * 
