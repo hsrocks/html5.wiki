@@ -10,7 +10,7 @@ So basically before going into HTML5 let us understand that :
 
 # Features of HTML 5
 
-* **Semantic Elements** - Sementic elements are those which gives the document some meaning as compared to those which just look a certain way but dont giving developer meaning .A semantic element clearly describes its meaning to both the browser and the developer. Eg. `<header>`,`<footer>`,`<article>`,`<section>`,`<main>`,`<aside>` 
+* **Semantic Elements** - Sementic elements are those which gives the document some meaning as compared to those which just look a certain way but does not give developer a context .A semantic element clearly describes its meaning to both the browser and the developer. Eg. `<header>`,`<footer>`,`<article>`,`<section>`,`<main>`,`<aside>` 
 
 * **New Doctype and Charset** - In html5 , defining the doctype is was easier. We can do like : 
 
@@ -22,3 +22,24 @@ HTML5 uses **UTF-8** and you define it with just one meta tag:
 <meta charset="UTF-8">
 
 > UTF-8 is default character encoding in HTML 5
+
+* **New Form Type** : Apart from the existing form input types . HTML 5 also support following other form input types : 
+
+1. datetime
+2. datetime-local
+3. date
+4. month
+5. week
+6. time
+7. number
+8. range
+9. email
+10. url
+
+* **Graphic Elements** : Earlier HTML supported displaying the existing image files . But now with the help of HTML5 element like `<canvas>` ; it provides rich set of APIs for in-browser drawing and graphics capabilities . These are the tags provided for enabling graphic capability : 
+
+1. `<canvas>`
+2. `<svg>`
+
+* **Multimedia Elements** - HTML5 has two elements ; `<audio>` and `<video>` , for embedding audio and video files into a web page. Earlier we have to use external plugins like flash , Silverlight etc to get media to be played but now instead of using 3rd party support we can use HTML element to do that. 
+
