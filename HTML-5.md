@@ -43,3 +43,12 @@ HTML5 uses **UTF-8** and you define it with just one meta tag:
 
 * **Multimedia Elements** - HTML5 has two elements ; `<audio>` and `<video>` , for embedding audio and video files into a web page. Earlier we have to use external plugins like flash , Silverlight etc to get media to be played but now instead of using 3rd party support we can use HTML element to do that. 
 
+# Few HTML5 elements
+
+## `<Header>` : Similar to `<div>` tag ; it also does not do anything but its a container for heading section of page or heading section of article . It can contain website branding, navigation elements etc.
+
+
+
+
+
+ 
