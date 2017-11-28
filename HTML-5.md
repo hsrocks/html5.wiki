@@ -12,4 +12,13 @@ So basically before going into HTML5 let us understand that :
 
 * **Semantic Elements** - Sementic elements are those which gives the document some meaning as compared to those which just look a certain way but dont giving developer meaning .A semantic element clearly describes its meaning to both the browser and the developer. Eg. `<header>`,`<footer>`,`<article>`,`<section>`,`<main>`,`<aside>` 
 
-* 
+* **New Doctype and Charset** - In html5 , defining the doctype is was easier. We can do like : 
+
+```
+<!DOCTYPE html>
+```
+HTML5 uses **UTF-8** and you define it with just one meta tag:
+
+<meta charset="UTF-8">
+
+> UTF-8 is default character encoding in HTML 5
