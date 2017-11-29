@@ -53,7 +53,15 @@ Similar to `<div>` tag ; it also does not do anything but its a container for he
 
 Similar to `<div>` tag ; it also does not do anything but its a container for footer section of page or footer section of article . It will mainly contain the copyright info or author info.
 
- 
+>  Refer to header-footer.html : https://github.com/hsrocks/html5
+
+ ## `<section>` And `<article>` : 
+
+The `<article>` and `<section>` tags are two more semantic tags that help boost up the search engine visibility .Articles can be composed of multiple sections, and a section can have multiple articles. For example 
+
+>  if you are looking at a blog, the front page might have a section for the listing of all the posts, and each post would be an article with a section for the actual post and another for comments.
+
+> In the newspaper ; their are various sport articles in the sport section, may have a score section in each article. 
 
 
 
