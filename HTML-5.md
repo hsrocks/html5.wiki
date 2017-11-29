@@ -98,5 +98,9 @@ The `<progress>` tag represents the progress of a task and also for task like se
 
 > Refer to example https://github.com/hsrocks/html5/blob/master/output-progress-meter.html
 
+## `<video>` and `<audio>`
 
+The `<audio>` tag defines sound, like music or other audio streams. Currently, there are 3 supported file formats for the `<audio>` element: MP3, Wav, and Ogg .The `<video>` tag specifies video, like a movie clip or other video streams.There are 3 supported video formats for the <video> element: MP4, WebM, and Ogg
  
+> IE version 8 and below does not support it
+
