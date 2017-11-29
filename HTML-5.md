@@ -25,16 +25,15 @@ HTML5 uses **UTF-8** and you define it with just one meta tag:
 
 * **New Form Type** : Apart from the existing form input types . HTML 5 also support following other form input types : 
 
-1. datetime
-2. datetime-local
-3. date
-4. month
-5. week
-6. time
-7. number
-8. range
-9. email
-10. url
+1. datetime-local
+2. date
+3. month
+4. week
+5. time
+6. number
+7. range
+8. email
+9. url
 
 * **Graphic Elements** : Earlier HTML supported displaying the existing image files . But now with the help of HTML5 element like `<canvas>` ; it provides rich set of APIs for in-browser drawing and graphics capabilities . These are the tags provided for enabling graphic capability : 
 
@@ -63,8 +62,30 @@ The `<article>` and `<section>` tags are two more semantic tags that help boost 
 
 > In the newspaper ; their are various sport articles in the sport section, may have a score section in each article. 
 
+> Refer example article-section.html on : https://github.com/hsrocks/html5
 
+## Input types
 
+In HTML5 their are lot of additional input types like 
 
+* email - Allows user to enter and edit an email address and also check if their is invalid email format
+
+> <input id="email" type="email">
+
+* search - Search are very similar to those of type text, except that they are intended for performing search.
+
+> Difference between search and text type comes into picture in terms of the way the browser is handling . Some browser shows the cross symbol to remove the search query and some browser saves the search history and provide the suggestion based on previous searches
+
+* color : 
+
+color provide a interface that lets a user specify a color, either by using a visual color picker interface or by entering the color into a text field in "#rrggbb" hexadecimal format. Only simple colors (with no alpha channel) are allowed.
+
+* file : 
+
+<input> elements with type="file" let the user to select files from their device storage. Once chosen, the files can be uploaded to a server using form submission, or manipulated using JavaScript code and the File API.
+
+> Note : Their are lot of other input types like tel, datetime-local,time etc that are in beta phase and most browser does not support them and will take them in normal text input mostly.
+
+> Refer to example input-type.html : https://github.com/hsrocks/html5
 
  
