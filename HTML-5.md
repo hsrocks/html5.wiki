@@ -94,9 +94,9 @@ The output tag allows to generate the result dynamically using the javascript. I
 
 * `<progress>` and `<meter>`
 
-The `<progress>` tag represents the progress of a task and also for task like searching db that has unknown duration whereas `<meter>` tag on other hand is for gauges and measurements of value (thermometers, quantity used, etc.).They perform pretty much the same job just the semantic is different
+The `<progress>` tag represents the progress of a task and also for task like searching db that has unknown duration whereas `<meter>` tag on other hand is for gauges and measurements of value (thermometers, quantity used, etc.).They perform pretty much do the same job just the semantic is different
 
-> Refer to example https://github.com/hsrocks/html5/blob/master/output-progress.html
+> Refer to example https://github.com/hsrocks/html5/blob/master/output-progress-meter.html
 
 
  
