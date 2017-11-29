@@ -88,4 +88,10 @@ color provide a interface that lets a user specify a color, either by using a vi
 
 > Refer to example input-type.html : https://github.com/hsrocks/html5
 
+* `<output>` : 
+
+The output tag allows to generate the result dynamically using the javascript. It has a value attribute that allows to assign the value using the javascript
+
+
+
  
