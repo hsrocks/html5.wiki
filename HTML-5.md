@@ -88,11 +88,11 @@ color provide a interface that lets a user specify a color, either by using a vi
 
 > Refer to example input-type.html : https://github.com/hsrocks/html5
 
-# `<output>` : 
+## `<output>` : 
 
 The output tag allows to generate the result dynamically using the javascript. It has a value attribute that allows to assign the value using the javascript
 
-# `<progress>` and `<meter>`
+## `<progress>` and `<meter>`
 
 The `<progress>` tag represents the progress of a task and also for task like searching db that has unknown duration whereas `<meter>` tag on other hand is for gauges and measurements of value (thermometers, quantity used, etc.).They perform pretty much do the same job just the semantic is different
 
